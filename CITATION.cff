@@ -3,16 +3,16 @@ message: "If you use this code in your research, please cite our paper."
 title: "Synthetic Memorization"
 type: software
 authors:
-  - family-names: "Usman Akbar"
-    given-names: "Muhammad"
+  - family-names: "Akbar"
+    given-names: "Muhammad Usman"
 repository-code: "https://github.com/muhamadusman/Synthetic_Memorization"
 license: MIT
 preferred-citation:
   type: article
   title: "Beware of diffusion models for synthesizing medical images - a comparison with GANs in terms of memorizing brain MRI and chest x-ray images"
   authors:
-    - family-names: "Usman Akbar"
-      given-names: "Muhammad"
+    - family-names: "Akbar"
+      given-names: "Muhammad Usman"
     - family-names: "Wang"
       given-names: "Wuhao"
     - family-names: "Eklund"

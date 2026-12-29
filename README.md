@@ -76,9 +76,9 @@ git clone https://github.com/muhamadusman/Synthetic_Memorization.git
 If you use this code in your research, please cite our paper:
 
 ```bibtex
-@article{usmanakbar2025beware,
+@article{akbar2025beware,
   title     = {Beware of diffusion models for synthesizing medical images - a comparison with {GANs} in terms of memorizing brain {MRI} and chest x-ray images},
-  author    = {Usman Akbar, Muhammad and Wang, Wuhao and Eklund, Anders},
+  author    = {Akbar, Muhammad Usman and Wang, Wuhao and Eklund, Anders},
   journal   = {Machine Learning: Science and Technology},
   volume    = {6},
   number    = {1},
